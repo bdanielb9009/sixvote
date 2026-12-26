@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sixvote"
+version = "0.5.0"
+description = "Ask several AI models the same question. Only trust what they agree on."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Battaglia" }]
+
+[project.scripts]
+sixvote = "sixvote.__main__:main"
+
+[tool.setuptools]
+packages = ["sixvote"]
+
+[tool.setuptools.package-data]
+sixvote = ["demo.json"]
