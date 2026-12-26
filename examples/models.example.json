@@ -1,0 +1,9 @@
+[
+  {"name": "claude", "service": "anthropic", "model": "claude-sonnet-5-6"},
+  {"name": "chatgpt", "service": "openai", "model": "gpt-6.1-sol"},
+  {"name": "mistral", "service": "mistral", "model": "mistral-large-4"},
+  {"name": "deepseek", "service": "deepseek", "model": "deepseek-v4-pro"},
+  {"name": "zai", "service": "zai", "model": "glm-5.4"},
+  {"name": "minimax", "service": "minimax", "model": "MiniMax-M3"},
+  {"name": "judge", "service": "gemini", "model": "gemini-3.1-pro-preview", "judge": true}
+]
