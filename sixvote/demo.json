@@ -1,0 +1,79 @@
+[
+  {
+    "question": "What year did the Sydney Harbour Bridge open?",
+    "fields": [
+      "year"
+    ],
+    "agree": 70,
+    "answers": {
+      "model-a": {
+        "year": "1932"
+      },
+      "model-b": {
+        "year": 1932
+      },
+      "model-c": {
+        "year": "1932"
+      },
+      "model-d": {
+        "year": "1931"
+      },
+      "model-e": {
+        "year": "1932"
+      }
+    }
+  },
+  {
+    "question": "Why is the Golden Gate Bridge painted orange?",
+    "fields": [
+      "choice"
+    ],
+    "agree": 70,
+    "answers": {
+      "model-a": {
+        "choice": "It suits the setting and shows up in fog",
+        "reason": "The warm color goes with the hills and stands out in fog."
+      },
+      "model-b": {
+        "choice": "It suits the setting and shows up in fog",
+        "reason": "The architect liked how it looked against the land and sea."
+      },
+      "model-c": {
+        "choice": "It was the cheapest paint",
+        "reason": "Orange primer was already on the steel."
+      },
+      "model-d": {
+        "choice": "It suits the setting and shows up in fog",
+        "reason": "Ships can see it more easily than grey."
+      },
+      "model-e": {
+        "choice": "It suits the setting and shows up in fog",
+        "reason": "It blends with the hills but contrasts with the water."
+      }
+    }
+  },
+  {
+    "question": "A blurry scan of a timetable. When does the last train leave?",
+    "fields": [
+      "last_train"
+    ],
+    "agree": 70,
+    "answers": {
+      "model-a": {
+        "last_train": "11:15 pm"
+      },
+      "model-b": {
+        "last_train": "11:45 pm"
+      },
+      "model-c": {
+        "last_train": "unknown"
+      },
+      "model-d": {
+        "last_train": "23:15"
+      },
+      "model-e": {
+        "last_train": "11:45 pm"
+      }
+    }
+  }
+]
